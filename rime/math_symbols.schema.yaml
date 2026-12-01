@@ -1,0 +1,32 @@
+schema:
+  schema_id: math_symbols
+  name: 数学符号
+  version: '1.0'
+
+menu:
+  page_size: 7
+
+engine:
+  processors:
+    - key_binder
+    - lua_processor@*math_digits
+    - selector
+    - speller
+    - navigator
+    - express_editor
+  segmentors:
+    - abc_segmentor
+    - fallback_segmentor
+  translators:
+    - lua_translator@*math_symbols
+
+speller:
+  alphabet: 'abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789\^_-><+-=()[]{}'
+  initials: '\'
+  delimiter: ''
+  auto_select: false
+
+key_binder:
+  bindings:
+    - {when: has_menu, accept: Tab, send: Page_Down}
+    - {when: paging, accept: Shift+Tab, send: Page_Up}

@@ -1,0 +1,29 @@
+# 符号、输入码、候选注释用 Tab 分隔。候选注释可以省略。
+# 同一输入码可以对应多个符号。靠前的条目先显示。
+∀	\forall
+∃	\exists
+∄	\nexists
+ε	\eps	\varepsilon
+ϵ	\eps	\epsilon
+δ	\delta
+∈	\in
+∉	\in	\notin
+∞	\in	\infty
+∩	\in	\cap
+⊂	\sub	\subset
+⊆	\sub	\subseteq
+⊊	\sub	\subsetneq
+⊃	\sub	\supset
+⊇	\sub	\supseteq
+∞	\infty
+ℝ	\mathbbR	\mathbb{R}
+ℕ	\mathbbN	\mathbb{N}
+ℤ	\mathbbZ	\mathbb{Z}
+ℚ	\mathbbQ	\mathbb{Q}
+ℂ	\mathbbC	\mathbb{C}
+ℵ₀	\alephzero	\aleph_0
+ℵ₁	\alephone	\aleph_1
+∅	\emptyset
+⇒	\Rightarrow
+⇔	\Leftrightarrow
+，	\ccomma

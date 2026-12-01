@@ -1,0 +1,10 @@
+patch:
+  "engine/processors/@before 0": lua_processor@*math_keys*processor
+  style:
+    candidate_list_layout: stacked
+    border_height: -2
+    border_width: -1
+    candidate_format: '[label] [candidate] [comment]'
+    font_face: 'STIX Two Math, PingFang SC'
+    font_point: 18
+    comment_font_point: 12

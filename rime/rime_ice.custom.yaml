@@ -1,0 +1,28 @@
+patch:
+  schema/name: 雾凇拼音 · 数学
+  menu/page_size: 5
+  "switches/+":
+    - name: prediction
+      states: [关闭联想, 开启联想]
+      reset: 1
+  engine/processors:
+    - predictor
+    - lua_processor@*pinyin_caps
+    - lua_processor@*math_keys*processor
+    - lua_processor@*select_character
+    - ascii_composer
+    - recognizer
+    - key_binder
+    - speller
+    - punctuator
+    - selector
+    - navigator
+    - express_editor
+  "engine/segmentors/@before 0": lua_segmentor@*math_keys*segmentor
+  "engine/translators/@before 0": predict_translator
+  "engine/translators/+":
+    - lua_translator@*math_symbols
+  predictor:
+    db: predict-zhs.db
+    max_candidates: 5
+    max_iterations: 1

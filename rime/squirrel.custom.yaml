@@ -1,0 +1,45 @@
+# 用于支持 NSGlassEffectView 的鼠须管构建。
+patch:
+  style:
+    color_scheme: liquid_glass_light
+    color_scheme_dark: liquid_glass_dark
+    candidate_list_layout: stacked
+    text_orientation: horizontal
+    inline_preedit: true
+    inline_candidate: false
+    translucency: true
+    show_paging: false
+    corner_radius: 13
+    hilited_corner_radius: 7
+    border_height: -6
+    border_width: -4
+    line_spacing: 3
+    candidate_format: '[label] [candidate] [comment]'
+    font_face: 'PingFang SC, STIX Two Math'
+    font_point: 16
+    label_font_face: 'PingFang SC'
+    label_font_point: 10
+    comment_font_face: Menlo
+    comment_font_point: 11
+  preset_color_schemes/liquid_glass_light:
+    name: 原生玻璃 · 浅色
+    back_color: '0x00000000'
+    text_color: '0x63564F'
+    candidate_text_color: '0x261F1C'
+    label_color: '0x63564F'
+    comment_text_color: '0x63564F'
+    hilited_candidate_back_color: '0x33F58D3B'
+    hilited_candidate_text_color: '0x261F1C'
+    hilited_candidate_label_color: '0x63564F'
+    hilited_comment_text_color: '0x63564F'
+  preset_color_schemes/liquid_glass_dark:
+    name: 原生玻璃 · 深色
+    back_color: '0x00000000'
+    text_color: '0xD9CCC4'
+    candidate_text_color: '0xFAF7F5'
+    label_color: '0xD9CCC4'
+    comment_text_color: '0xD9CCC4'
+    hilited_candidate_back_color: '0x57E89A4D'
+    hilited_candidate_text_color: '0xFAF7F5'
+    hilited_candidate_label_color: '0xD9CCC4'
+    hilited_comment_text_color: '0xD9CCC4'

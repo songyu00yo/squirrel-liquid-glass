@@ -1,0 +1,9 @@
+.DS_Store
+*.app/
+build/
+--help/
+*.userdb/
+*.userdb.txt
+installation.yaml
+user.yaml
+predict-zhs.db
